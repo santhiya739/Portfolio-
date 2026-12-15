@@ -1,7 +1,7 @@
 import {useEffect} from 'react';import gsap from 'gsap';import {ScrollTrigger} from 'gsap/ScrollTrigger';import Lenis from 'lenis';
 import Hero from './Hero.jsx';import Door from './Door.jsx';import Work from './Work.jsx';import Projects from './Projects.jsx';import Skills from './Skills.jsx';import Journey from './Journey.jsx';import Contact from './Contact.jsx';
 import {me} from './data.js';
-gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});if('scrollRestoration' in history)history.scrollRestoration='manual';
 export default function App(){
  useEffect(()=>{const l=new Lenis();l.on('scroll',ScrollTrigger.update);
   const t=s=>l.raf(s*1000);gsap.ticker.add(t);gsap.ticker.lagSmoothing(0);window.__lenis=l;
